@@ -23,6 +23,7 @@ In an environment dominated by monoliths, agility is key to the success of this 
   - Authorization with JWT
 - PostgreSQL for the database
 - Automated test coverage
+- Git Flow patterns
 
 ## Getting Started
 
