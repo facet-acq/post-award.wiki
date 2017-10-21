@@ -23,7 +23,11 @@ In an environment dominated by monoliths, agility is key to the success of this 
   - Authorization with JWT
 - PostgreSQL for the database
 - Automated test coverage
-- Git Flow patterns
+- Git Flow pattern
+
+### Guidelines
+
+- Business logic should be separated into areas of concern so modules can be included as needed. For example, Department of Defense logic should be optional such that it will not conflict or impact General Services Administration logic unless the implementation necessitates.
 
 ## Getting Started
 
@@ -33,4 +37,8 @@ Please open an issue, leave a comment or send me a message if you're interested 
 
 ### Technical 
 
-For technical contributors please set up your local environment using Laravel Valet, PostgreSQL 10+ and Redis for caching and session management. If you're new to Laravel, please consider [laracasts education courses](https://laracasts.com). They are an amazing resource on Laravel, Vue and modern coding practices.
+For technical contributors please set up your local environment using Laravel Valet, PostgreSQL 10+ and Redis for caching and session management. 
+
+If you're new to Laravel, please consider [laracasts education courses](https://laracasts.com). They are an amazing resource on Laravel, Vue and modern coding practices.
+
+If you're not a PHP fan or would prefer to contribute in a different way, please open an issue. The vision of this project is to establish a series of micro-services exchanging information in common defined ways so if you want to do site scraping in python or node or java and contribute that code, please don't be shy! We can certainly use the help.
