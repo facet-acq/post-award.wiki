@@ -70,7 +70,12 @@ With its convenient plugin for Mac and Windows development platforms, even with 
 
 To start, run `git flow init -d` to initialize git basics in your repository.
 
-Then to work on a feature run `git flow feature start [myFeatureName]`. Then make your related commits, and finally run `git flow feature finish [myFeatureName]`, which will collapse the feature branch back into develop. To simplify your workflow, please pull the organization's develop branch before finishing your feature and pushing your updated develop branch to your fork., then raise your pull request from your completed feature set to the organization's `develop` branch.
+Then to work on a feature run `git flow feature start [myFeatureName]`. Then make your related commits, and finally run `git flow feature finish [myFeatureName]`, which will collapse the feature branch back into develop. To simplify your workflow, please pull the organization's `develop` branch before finishing your feature and pushing your updated develop branch to your fork; then, raise your pull request from your completed feature set to the organization's `develop` branch.
+
+
+#### Release Conventions
+
+This project follows [Semantic Versioning](https://semver.org/) as a release schema. Release candidates will be announced via Issues, so please watch the project to get the latest updates and all completed features will be included in a release.
 
 ### Pull Requests
 
