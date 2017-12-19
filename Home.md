@@ -12,23 +12,6 @@ All contributions are welcome! While I can draw on my past experience in these p
 
 This project leverages the open source supporting ZenHub application. Please open an issue to get access to the workspace and get familiar with the [ZenHub documentation](https://www.zenhub.com/guides#getting-started) while we get you processed! 😎 
 
-## Norms
-
-In an environment dominated by monoliths, agility is key to the success of this and any facet-acq project. This is the single guiding principle.
-
-### Goals/Initial Decisions
-
-- VueJS for the UI 
-  - designed as a single page application
-  - Bulma.io as a UI framework
-  - Web Sockets (avoid polling)
-- Laravel for the application layer/backend
-  - Php 7.1+
-  - Authorization with JWT
-- PostgreSQL for the database
-- Automated test coverage
-- Git Flow pattern
-
 ### Guidelines
 
 - Business logic should be separated into areas of concern so modules can be included as needed. For example, Department of Defense logic should be optional such that it will not conflict or impact General Services Administration logic unless the implementation necessitates.
