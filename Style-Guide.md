@@ -46,9 +46,11 @@ Like most things, this is made extremely easy by the [homebrew](https://brew.sh/
 
 #### Unix
 
-Depends on your distribution, but if you're using Linux for development, first off hats off to you, second, you probably don't need my install notes, but finally, you can install through your favorite package manager. On CentOS run `yum install gitflow`  
+Depends on your distribution, but if you're using Linux for development, first off hats off to you, second, you probably don't need my install notes, but finally, you can install through your favorite package manager. On CentOS run `yum install gitflow`, on Debian it's a little tricky but [explained here pretty well](https://github.com/petervanderdoes/gitflow-avh/wiki/Installing-on-Linux,-Unix,-etc.).
 
 #### Windows
+
+I'm sorry that I'm not more familiar with this workflow. I don't develop on the windows platform. I'd recommend considering running a virtual Linux box for doing development or using Docker so these are non-issues, however, you can also [reference this article](https://github.com/nvie/gitflow/wiki/Windows) for a pretty good explaination about the hoops to make it work natively on windows.
 
 #### Advantages
 
