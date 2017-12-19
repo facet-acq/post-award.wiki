@@ -6,7 +6,7 @@ Wording matters. If you're not sure, ask!
 
 All requirements should adhere to [RFC-2119](https://www.ietf.org/rfc/rfc2119.txt) conventions, but in the spirit of agile, understand that epics and stories (issues) are conversation starters and should be discussed within each thread, so these are subject to change. 
 
-Changes in stated requirements **must** be highlighted within the issue discussion thread.
+Changes in stated requirements **must** be highlighted in the issue discussion thread.
 
 ## Coding Styles
 
@@ -38,6 +38,18 @@ This project leverages the popular Git-Flow as a general rule. If you're not cur
 
 _tl;dr_ all work is done in feature branches, these merge to develop which branches a release which is then merged back into both develop and master. Hotfixes are based on master and closed on merge to master and develop.
 
+### Installing Git Flow
+
+#### Mac
+
+Like most things, this is made extremely easy by the [homebrew](https://brew.sh/) package manager. Just run `brew install git-flow`. While you're at it, run `brew install git` as well to get a more recent copy of the git program than Apple installs.
+
+#### Unix
+
+Depends on your distribution, but if you're using Linux for development, first off hats off to you, second, you probably don't need my install notes, but finally, you can install through your favorite package manager. On CentOS run `yum install gitflow`  
+
+#### Windows
+
 #### Advantages
 
 This method ensures that:
@@ -51,6 +63,12 @@ This method ensures that:
 - hotfixes are supported
 
 With its convenient plugin for Mac and Windows development platforms, even with simple understanding of the CLI concepts, the convention is easy to follow.
+
+### Using Git Flow
+
+To start, run `git flow init -d` to initialize git basics in your repository.
+
+Then to work on a feature run `git flow feature start [myFeatureName]`. Then make your related commits, and finally run `git flow feature finish [myFeatureName]`, which will collapse the feature branch back into develop. To simplify your workflow, please pull the organization's develop branch before finishing your feature and pushing your updated develop branch to your fork., then raise your pull request from your completed feature set to the organization's `develop` branch.
 
 ### Pull Requests
 
