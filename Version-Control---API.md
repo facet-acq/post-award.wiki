@@ -1,7 +1,5 @@
 # API Strategy
 
-## Swagger Documentation
-
 ## Guidelines
 
 - All APIs should adhere to standard REST conventions
@@ -17,3 +15,7 @@
   - A single item
 - All responses _should_ be in `application/json` format
 - API versioning _must_ included in the URI
+
+## Swagger Documentation
+
+In order to make the API usable, each endpoint requires documentation. The Swagger 2.0 API standard is employed for this use.
