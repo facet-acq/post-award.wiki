@@ -49,3 +49,13 @@ While the application stack can be deployed on bare metal, on-premise virtualiza
 ## Containerization
 
 The security advantages of a well-architected [Docker](https://www.docker.com/) container deployment of application components make this a worthwhile option to explore. Additionally, in a cloud-based environment, such containers allow for faster scaling during high volume transaction processing and pay for this increased capacity only when necessary.
+
+To maximize scalability and resiliency, application containers are designed to be stateless and independent. The application is designed to sustain 99.99% availability and maintain data integrity with 99.999999999% durability including the simultaneous loss of two data centers within a single region without processing or user impact.
+
+![Architecture diagram of Post-Award system deployment](https://raw.githubusercontent.com/facet-acq/post-award/develop/design/DeployingPostAward.png)
+
+### EDI Processing
+
+While data will be processed by Post Award itself as RESTful API calls, most data today is handled as some form of EDI including X12 and XML data. To provide parity, the application supports this structure and has been designed for 99.99% availability across two geographic regions and two isolated/distinct data centers within each region.
+
+![Architecture Diagram for EDI Processing and Archival](https://raw.githubusercontent.com/facet-acq/post-award/develop/design/IncomingData_Handling.png)
