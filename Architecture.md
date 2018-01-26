@@ -32,7 +32,8 @@ In an environment dominated by monoliths, agility is key to the success of this 
 - Automated test coverage
   - [Laravel Dusk](https://laravel.com/docs/5.5/dusk) Browser based testing
   - [PHPUnit](https://laravel.com/docs/5.5/http-tests) Unit, Service, API and Application Testing
-  - [Vue Unit Testing](https://vuejs.org/v2/guide/unit-testing.html) UI component testing 
+  - [Vue Unit Testing](https://vuejs.org/v2/guide/unit-testing.html) UI component testing
+- [Codacy](https://www.codacy.com/) Static Code Linting
 
 ## Deployment
 
