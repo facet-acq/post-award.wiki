@@ -43,7 +43,18 @@ Given that many agencies struggle with cloud procedures and adoption, as well as
 
 ### Provisioning as Code
 
-Linux configuration is a complex topic and requires can require both advanced competency and attention to detail when applying it to multiple servers. While many tools seek to solve this issue, they often require significant overhead including installed clients and polling processes that cost CPU cycles and can contribute to poor performance. Immune to this and leveraging SSH secure access is [Ansible](https://www.ansible.com/) which allows simple declaration of target state and will then will SSH to the server, determine current state and then apply only the changes needed to ensure the state moves to match the target. This is a powerful concept that allows full auditabilty of system configuration, changes over time on a push basis and a well-controlled deployment path that can be fully tested with confidence on non-production servers.
+Linux configuration is a complex topic and requires can require both advanced competency and attention to detail when applying it to multiple servers. While many tools seek to solve this issue, they often require significant overhead including installed clients and polling processes that cost CPU cycles and can contribute to poor performance. Immune to this and leveraging SSH secure access is [Ansible](https://www.ansible.com/) which allows simple declaration of target state and will then will SSH to the server, determine current state and then apply only the changes needed to ensure the state moves to match the target. 
+
+This is a powerful concept that allows 
+
+- provisioning as code
+- full tracking version control system 
+- full audit trail of system configuration
+- changes over time on a push basis
+- a well-controlled deployment path 
+  - fully testable
+  - repeatable
+  - idempotent deployment works on any server of the same distribution
 
 ## Infrastructure Provider
 
