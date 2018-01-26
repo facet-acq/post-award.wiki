@@ -60,7 +60,7 @@ This is a powerful concept that allows
 
 While this project is not directly endorsing AWS, it is the dominant cloud services provider and includes a [FedRAMP](https://www.fedramp.gov/) certified infrastructure set as well as [ISO-27001](https://www.iso.org/isoiec-27001-information-security.html) & [ISO-9001:2015](https://www.iso.org/obp/ui/#iso:std:iso:9001:ed-5:v1:en) certification.
 
-While the application stack can be deployed on bare metal, on-premise virtualization, or in a custom air-gapped network, the cost and security benefits of AWS make it a compelling option and convenient testing paradigm. As such Terraform configuration for AWS is included in this repository.
+Since the application requires only the standard Linux, Nginx, Postgres, PHP stack, the application stack can be deployed in a container, a cloud-based virtual machine, on-premise virtualization, on bare metal, or in a custom air-gapped network. However, the cost, push button scaling and security benefits of AWS make it a compelling option for all services - and convenient testing paradigm. As such Terraform configuration for AWS is included in this repository.
 
 ## Containerization
 
