@@ -4,7 +4,7 @@
 
 - All APIs should adhere to standard REST conventions
 - Error codes should be chosen as detailed as possible following [rfc-7231 section 6](https://tools.ietf.org/html/rfc7231#section-6)
-  - No response code returned by the application _should_ end in `00`
+  - No non-getter response code returned by the application _should_ end in `00`
   - Codes should always be considered from the part of the application. 
     - 4XX series codes relate to data received from a client
     - 5XX series codes relate to how the data was processed and internal issues
